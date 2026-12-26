@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#8FB28C">
+  <link rel="manifest" href="manifest.json">
+  <title>Youngvest</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="intro-aktif" data-waktu="pagi">
+  <div id="intro-overlay" class="intro-overlay" aria-label="Youngvest">
+    <div id="intro-text" class="intro-text">youngvest</div>
+    <div id="loading-box" class="loading-box hidden">
+      <div id="loading-num" class="loading-num">0%</div>
+      <div class="loading-track"><div id="loading-bar" class="loading-bar"></div></div>
+    </div>
+  </div>
+
+  <div class="app">
+    <main class="pages">
+      <!-- LOBBY -->
+      <section id="view-lobby" class="page lobby-page active">
+        <div class="pond-bg" aria-hidden="true">
+          <div class="pond-bg-inner">
+            <span class="firefly f1"></span><span class="firefly f2"></span>
+            <span class="firefly f3"></span><span class="firefly f4"></span><span class="firefly f5"></span>
+
+            <svg class="koi" viewBox="0 0 64 28">
+              <path d="M18 14Q6 6 4 14Q6 22 18 14Z" fill="#F5A78A"/>
+              <ellipse cx="38" cy="8" rx="6" ry="3" transform="rotate(-25 38 8)" fill="#F9C6B0"/>
+              <ellipse cx="38" cy="20" rx="6" ry="3" transform="rotate(25 38 20)" fill="#F9C6B0"/>
+              <path d="M16 14Q30 4 48 9Q58 14 48 19Q30 24 16 14Z" fill="#FFF7EE"/>
+              <ellipse cx="42" cy="13" rx="6" ry="4" fill="#E88463"/>
+              <circle cx="28" cy="15" r="4" fill="#E88463"/>
+              <circle cx="49" cy="11.8" r="1.2" fill="#43362E"/>
+              <circle cx="49" cy="16.2" r="1.2" fill="#43362E"/>
+            </svg>
+
+            <svg class="pond-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <clipPath id="clip-eye-l"><circle cx="103" cy="77" r="6.7"/></clipPath>
+                <clipPath id="clip-eye-r"><circle cx="129" cy="77" r="6.7"/></clipPath>
+              </defs>
+              <ellipse class="ripple" cx="180" cy="378" rx="66" ry="31"/>
+              <ellipse class="ripple r2" cx="204" cy="516" rx="46" ry="21"/>
+              <ellipse cx="132" cy="212" rx="20" ry="9" fill="#A9C6A3"/>
+              <line x1="132" y1="212" x2="148" y2="209" stroke="#85A781" stroke-width="1.5" stroke-linecap="round"/>
+
+              <g transform="translate(0,228)">
+                <path d="M180 148L228 162A56 26 0 1 1 220 130Z" fill="#8FB28C"/>
+                <path d="M180 148L140 141M180 148L165 169M180 148L188 126" stroke="#769A73" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+                <g transform="translate(64,38)">
+                  <g class="frog">
+                    <ellipse cx="116" cy="108" rx="22" ry="7" fill="#6F946C" opacity=".45"/>
+                    <ellipse cx="98" cy="103" rx="10" ry="7" transform="rotate(-15 98 103)" fill="#6FA16E"/>
+                    <ellipse cx="134" cy="103" rx="10" ry="7" transform="rotate(15 134 103)" fill="#6FA16E"/>
+                    <ellipse cx="116" cy="95" rx="22" ry="18" fill="#88BA84"/>
+                    <ellipse cx="116" cy="100" rx="14" ry="10" fill="#E8F0DC"/>
+                    <g id="frog-face-track">
+                      <circle cx="103" cy="77" r="9.4" fill="#88BA84"/>
+                      <circle cx="129" cy="77" r="9.4" fill="#88BA84"/>
+                      <g clip-path="url(#clip-eye-l)">
+                        <circle cx="103" cy="77" r="6.7" fill="#F8FBF4"/>
+                        <circle id="pupil-l" cx="103" cy="76" r="3.6" fill="#43362E"/>
+                        <circle id="glint-l" cx="104.1" cy="74.8" r="1.25" fill="#FFF"/>
+                        <rect class="frog-lid" x="95" y="69" width="16" height="16" fill="#88BA84"/>
+                      </g>
+                      <g clip-path="url(#clip-eye-r)">
+                        <circle cx="129" cy="77" r="6.7" fill="#F8FBF4"/>
+                        <circle id="pupil-r" cx="129" cy="76" r="3.6" fill="#43362E"/>
+                        <circle id="glint-r" cx="130.1" cy="74.8" r="1.25" fill="#FFF"/>
+                        <rect class="frog-lid" x="121" y="69" width="16" height="16" fill="#88BA84"/>
+                      </g>
+                      <ellipse cx="98" cy="87" rx="4.5" ry="2.5" fill="#E8B8BE" opacity=".9"/>
+                      <ellipse cx="134" cy="87" rx="4.5" ry="2.5" fill="#E8B8BE" opacity=".9"/>
+                      <path d="M110 88Q116 93 122 88" fill="none" stroke="#43362E" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                    <circle cx="108" cy="109" r="3.5" fill="#77AA74"/>
+                    <circle cx="124" cy="109" r="3.5" fill="#77AA74"/>
+                  </g>
+                </g>
+              </g>
+
+              <g transform="translate(-64,412)">
+                <path d="M268 104L238 93A40 18 0 1 1 234 114Z" fill="#9BBF97"/>
+                <g transform="translate(0,12)">
+                  <ellipse cx="255" cy="79" rx="7" ry="12" transform="rotate(-35 255 79)" fill="#DF9FA8"/>
+                  <ellipse cx="281" cy="79" rx="7" ry="12" transform="rotate(35 281 79)" fill="#DF9FA8"/>
+                  <ellipse cx="261" cy="77" rx="6.5" ry="13" transform="rotate(-16 261 77)" fill="#EBBAC2"/>
+                  <ellipse cx="275" cy="77" rx="6.5" ry="13" transform="rotate(16 275 77)" fill="#EBBAC2"/>
+                  <ellipse cx="268" cy="76" rx="6.5" ry="14" fill="#F8DDE1"/>
+                  <circle cx="268" cy="83" r="3" fill="#F2D08B"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="pond-scrim"></div>
+        </div>
+
+        <div class="lobby-content">
+          <header class="top-bar">
+            <div>
+              <p class="brand">youngvest</p>
+              <p id="live-date" class="sub-text lobby-sub">-</p>
+            </div>
+            <div id="live-clock" class="clock-pill">--:--</div>
+          </header>
+
+          <div class="greeting-row">
+            <div class="greeting-box">
+              <h1 id="greeting" class="greeting">-</h1>
+              <p id="sub-greeting" class="sub-text lobby-sub" data-i18n="lobby.sub">Bagaimana hari ini?</p>
+            </div>
+            <span id="waktu-badge" class="waktu-badge">-</span>
+          </div>
+
+          <div class="lobby-glass-layout">
+            <button type="button" class="glass-card" data-view="todo">
+              <span class="menu-icon icon-sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12.2 2.3 2.3 4.7-5"/></svg>
+              </span>
+              <span class="menu-title" data-i18n="nav.todo">To-Do List</span>
+              <span id="todo-summary" class="menu-meta">0 / 0</span>
+            </button>
+
+            <button type="button" class="glass-card" data-view="statistik">
+              <span class="menu-icon icon-pond" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 19V11M12 19V6M19 19v-8"/></svg>
+              </span>
+              <span class="menu-title" data-i18n="nav.stats">Statistik</span>
+              <span id="stat-summary" class="menu-meta">0</span>
+            </button>
+
+            <div class="center-space" aria-hidden="true"></div>
+
+            <button type="button" class="glass-card" data-view="jurnal">
+              <span class="menu-icon icon-lotus" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6M9 13h4"/></svg>
+              </span>
+              <span class="menu-title" data-i18n="nav.journal">Jurnal</span>
+              <span id="jurnal-summary" class="menu-meta">1</span>
+            </button>
+
+            <button type="button" class="glass-card" data-view="atur">
+              <span class="menu-icon icon-sand" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 4v2.2M12 17.8V20M4 12h2.2M17.8 12H20M6.3 6.3l1.6 1.6M16.1 16.1l1.6 1.6M17.7 6.3l-1.6 1.6M7.9 16.1l-1.6 1.6"/></svg>
+              </span>
+              <span class="menu-title" data-i18n="nav.settings">Atur</span>
+              <span class="menu-meta" data-i18n="nav.settingsSub">Habit & setelan</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TO-DO LIST -->
+      <section id="view-todo" class="page sub-page">
+        <header class="sub-head">
+          <button type="button" class="back-btn" data-view="lobby">&larr; <span data-i18n="common.pond">Kolam</span></button>
+          <div class="sub-head-row">
+            <div>
+              <h1 data-i18n="todo.title">To-Do List</h1>
+              <p id="todo-date" class="sub-text">-</p>
+            </div>
+            <span id="save-status" class="save-pill" data-i18n="common.saved">Tersimpan otomatis</span>
+          </div>
+        </header>
+
+        <div class="card">
+          <div class="card-row">
+            <h2 data-i18n="todo.progress">Progres Hari Ini</h2>
+            <span id="progress-text" class="badge">0 / 0</span>
+          </div>
+          <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+        </div>
+
+        <form id="todo-form" class="card stack-form">
+          <input type="text" id="todo-input" class="field" maxlength="80" required data-i18n-ph="todo.ph">
+          <label class="toggle-box">
+            <input type="checkbox" id="todo-repeat">
+            <span data-i18n="todo.repeat">Ulangi otomatis</span>
+          </label>
+          <div id="schedule-wrap" class="anim-collapse">
+            <div class="collapse-inner">
+              <label for="todo-schedule" class="opt-label" data-i18n="todo.schedule">Jadwal ulang</label>
+              <select id="todo-schedule" class="field field-sm">
+                <option value="setiap" data-i18n="sched.setiap">Setiap hari</option>
+                <option value="weekday" data-i18n="sched.weekday">Senin – Jumat</option>
+                <option value="weekend" data-i18n="sched.weekend">Sabtu – Minggu</option>
+              </select>
+            </div>
+          </div>
+          <div class="opt-row">
+            <label for="todo-target" class="opt-label">
+              <span data-i18n="todo.target">Target angka</span>
+              <span class="muted-note" data-i18n="common.optional">(opsional)</span>
+            </label>
+            <input type="number" id="todo-target" class="field field-num" min="1" max="999" placeholder="1">
+          </div>
+          <button type="submit" class="btn-primary" data-i18n="todo.addBtn">Tambah ke daftar</button>
+        </form>
+
+        <div class="card">
+          <div class="card-row">
+            <h2 data-i18n="todo.todayOnly">Khusus Hari Ini</h2>
+            <span id="task-count" class="sub-text">0</span>
+          </div>
+          <ul id="task-list" class="item-list"></ul>
+        </div>
+
+        <div class="card">
+          <div class="card-row">
+            <h2 data-i18n="todo.recurring">Berulang Otomatis</h2>
+            <span id="habit-count" class="sub-text">0</span>
+          </div>
+          <ul id="habit-list" class="item-list"></ul>
+        </div>
+      </section>
+
+      <!-- JURNAL -->
+      <section id="view-jurnal" class="page sub-page jurnal-sub-page">
+        <header class="sub-head jurnal-head">
+          <div class="jurnal-top-row">
+            <button type="button" class="back-btn" data-view="lobby">&larr; <span data-i18n="common.pond">Kolam</span></button>
+            <span id="jurnal-save-status" class="save-pill" data-i18n="common.saved">Tersimpan otomatis</span>
+          </div>
+        </header>
+
+        <div id="jurnal-shelf">
+          <div class="shelf-head">
+            <div>
+              <h1 data-i18n="journal.shelfTitle">Rak Jurnal</h1>
+              <p class="sub-text" data-i18n="journal.shelfSub">Pilih buku atau ganti nama langsung di cover</p>
+            </div>
+            <button type="button" id="btn-new-book" class="chip-btn" data-i18n="journal.newBook">+ Buku Baru</button>
+          </div>
+          <div id="book-shelf-grid" class="book-shelf-grid"></div>
+        </div>
+
+        <div id="jurnal-book" class="jurnal-book hidden">
+          <div class="book-toolbar">
+            <button type="button" id="btn-back-shelf" class="tool-pill">&larr; <span data-i18n="journal.shelf">Rak</span></button>
+            <button type="button" id="btn-open-picker" class="tool-pill picker-trigger">-</button>
+            <button type="button" id="btn-add-page" class="tool-pill accent-pill" data-i18n="journal.addPage">+ Hal</button>
+          </div>
+
+          <div id="book-stage" class="book-stage">
+            <div class="book-container">
+              <div class="book-edge-stack" aria-hidden="true"></div>
+              <div class="book-spine-strip" aria-hidden="true"></div>
+              <div id="book-live-page" class="book-page-base"></div>
+              <div id="flip-layer" class="flip-layer" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="book-nav-bar">
+            <button type="button" id="btn-prev-page" class="nav-arrow-btn" aria-label="Previous">&lsaquo;</button>
+            <span id="book-nav-label" class="book-nav-label">-</span>
+            <button type="button" id="btn-next-page" class="nav-arrow-btn" aria-label="Next">&rsaquo;</button>
+          </div>
+          <p class="swipe-hint" data-i18n="journal.swipeHint">Geser kiri atau kanan di area buku buat balik halaman</p>
+
+          <div id="fab-wrap" class="fab-wrap hidden">
+            <div id="photo-menu" class="photo-menu anim-pop" role="menu">
+              <button type="button" id="btn-pick-gallery" class="photo-menu-btn" role="menuitem">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 15-5-5L5 19"/></svg>
+                <span data-i18n="journal.gallery">Pilih Galeri</span>
+              </button>
+              <button type="button" id="btn-open-camera" class="photo-menu-btn" role="menuitem">
+                <svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13.5" r="3.2"/></svg>
+                <span data-i18n="journal.camera">Buka Kamera</span>
+              </button>
+            </div>
+            <button type="button" id="fab-add-photo" class="fab-btn" data-i18n-aria="journal.addPhoto">+</button>
+          </div>
+        </div>
+
+        <input type="file" id="input-gallery" accept="image/*" hidden>
+        <input type="file" id="input-camera-fallback" accept="image/*" capture="environment" hidden>
+
+        <div id="page-picker-modal" class="jurnal-modal anim-modal" role="dialog" aria-modal="true">
+          <div class="modal-backdrop" data-close="picker"></div>
+          <div class="modal-card">
+            <div class="modal-head">
+              <h2 data-i18n="journal.pickPage">Pilih Halaman</h2>
+              <button type="button" id="btn-close-picker" class="modal-close">&times;</button>
+            </div>
+            <div id="page-picker-grid" class="page-picker-grid"></div>
+          </div>
+        </div>
+
+        <div id="camera-modal" class="jurnal-modal anim-modal" role="dialog" aria-modal="true">
+          <div class="modal-backdrop" data-close="camera"></div>
+          <div class="modal-card">
+            <div class="modal-head">
+              <h2 data-i18n="journal.takePhoto">Ambil Foto</h2>
+              <button type="button" id="btn-close-camera" class="modal-close">&times;</button>
+            </div>
+            <div class="camera-view-wrap">
+              <video id="camera-video" autoplay playsinline muted></video>
+              <canvas id="camera-canvas" hidden></canvas>
+            </div>
+            <p id="camera-error" class="camera-error hidden"></p>
+            <div class="camera-controls">
+              <button type="button" id="btn-switch-camera" class="mini-btn" data-i18n="journal.switchCam">Ganti Kamera</button>
+              <button type="button" id="btn-shutter" class="shutter-btn" data-i18n-aria="journal.shutter"></button>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATISTIK -->
+      <section id="view-statistik" class="page sub-page">
+        <header class="sub-head">
+          <button type="button" class="back-btn" data-view="lobby">&larr; <span data-i18n="common.pond">Kolam</span></button>
+          <div class="sub-head-row">
+            <h1 data-i18n="stats.title">Statistik</h1>
+          </div>
+        </header>
+
+        <div class="card stat-hero-card">
+          <div class="stat-ring-wrap">
+            <svg class="stat-ring-svg" viewBox="0 0 112 112" aria-hidden="true">
+              <circle class="stat-ring-track" cx="56" cy="56" r="48"/>
+              <circle id="stat-ring-fill" class="stat-ring-fill" cx="56" cy="56" r="48"/>
+            </svg>
+            <div class="stat-ring-center">
+              <svg id="stat-ring-lotus" class="ring-lotus-icon" viewBox="0 0 36 28" aria-hidden="true">
+                <ellipse cx="10" cy="18" rx="4.5" ry="7" transform="rotate(-38 10 18)" fill="#DF9FA8"/>
+                <ellipse cx="26" cy="18" rx="4.5" ry="7" transform="rotate(38 26 18)" fill="#DF9FA8"/>
+                <ellipse cx="13.5" cy="15" rx="4.2" ry="8" transform="rotate(-16 13.5 15)" fill="#EBBAC2"/>
+                <ellipse cx="22.5" cy="15" rx="4.2" ry="8" transform="rotate(16 22.5 15)" fill="#EBBAC2"/>
+                <ellipse cx="18" cy="14" rx="4.2" ry="9" fill="#FBE4E8"/>
+                <circle cx="18" cy="18.5" r="2.2" fill="#F2D08B"/>
+              </svg>
+              <span id="stat-ring-pct" class="stat-ring-pct">0%</span>
+              <span id="stat-ring-frac" class="stat-ring-frac">0 / 0</span>
+            </div>
+          </div>
+
+          <div class="stat-hero-info">
+            <h2 data-i18n="stats.today">Hari Ini</h2>
+            <div class="stat-mini-rows">
+              <div class="stat-mini-line"><span class="stat-dot dot-done"></span><span data-i18n="stats.done">Selesai</span><strong id="stat-today-done">0</strong></div>
+              <div class="stat-mini-line"><span class="stat-dot dot-left"></span><span data-i18n="stats.left">Tersisa</span><strong id="stat-today-left">0</strong></div>
+              <div class="stat-mini-line"><span class="stat-dot dot-pond"></span><span data-i18n="stats.pond">Kolam</span><strong id="stat-pond-status">-</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-row">
+            <h2 data-i18n="stats.streak">Streak</h2>
+            <span id="stat-streak-badge" class="badge">0</span>
+          </div>
+          <div class="streak-meta-strip">
+            <div class="streak-stat-box">
+              <span class="streak-label" data-i18n="stats.currentStreak">Beruntun sekarang</span>
+              <span id="stat-streak-big" class="streak-value">0</span>
+            </div>
+            <span class="streak-divider" aria-hidden="true"></span>
+            <div class="streak-stat-box">
+              <span class="streak-label" data-i18n="stats.bestStreak">Rekor terbaik</span>
+              <span id="stat-streak-best" class="streak-value">0</span>
+            </div>
+          </div>
+
+          <div class="gh-box">
+            <div class="gh-body">
+              <div id="gh-days" class="gh-days" aria-hidden="true"></div>
+              <div id="gh-scroll" class="gh-scroll">
+                <div id="gh-months" class="gh-months" aria-hidden="true"></div>
+                <div id="gh-grid" class="gh-grid" role="group"></div>
+              </div>
+            </div>
+            <div class="gh-footer">
+              <p id="gh-detail-note" class="gh-detail-note" data-i18n="stats.tapCell">Ketuk kotak buat lihat detail.</p>
+              <div class="gh-legend" aria-hidden="true">
+                <span data-i18n="stats.less">Dikit</span>
+                <span class="gh-cell lvl-0"></span><span class="gh-cell lvl-1"></span><span class="gh-cell lvl-2"></span><span class="gh-cell lvl-3"></span><span class="gh-cell lvl-4"></span>
+                <span data-i18n="stats.more">Banyak</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="chart-head">
+            <div>
+              <h2 data-i18n="stats.chartTitle">Grafik Selesai</h2>
+              <p id="chart-focus-label" class="sub-text">-</p>
+            </div>
+            <div class="seg-toggle" role="tablist">
+              <button type="button" id="chart-range-7" class="seg-btn active" role="tab" data-i18n="stats.r7">7 hari</button>
+              <button type="button" id="chart-range-week" class="seg-btn" role="tab" data-i18n="stats.rWeek">Minggu</button>
+            </div>
+          </div>
+          <div id="stat-bar-chart" class="stat-bar-chart"></div>
+          <p class="stat-detail-note" data-i18n="stats.chartHint">Centang tugas di To-Do List biar batangnya makin tinggi.</p>
+        </div>
+
+        <div class="stat-grid-2">
+          <div class="card stat-tile">
+            <span class="stat-tile-label" data-i18n="stats.totalAll">Total selesai</span>
+            <span id="stat-total-all" class="stat-tile-val">0</span>
+            <span class="stat-tile-sub" data-i18n="stats.allTime">sepanjang tercatat</span>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-tile-label" data-i18n="stats.avg7">Rata-rata 7 hari</span>
+            <span id="stat-avg-week" class="stat-tile-val">0</span>
+            <span class="stat-tile-sub" data-i18n="stats.perDay">tugas per hari</span>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-tile-label" data-i18n="stats.bestDay">Hari terbaik</span>
+            <span id="stat-best-day" class="stat-tile-val">0</span>
+            <span class="stat-tile-sub" data-i18n="stats.inOneDay">tugas dalam sehari</span>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-tile-label" data-i18n="stats.consistency">Konsistensi</span>
+            <span id="stat-consistency" class="stat-tile-val">0/7</span>
+            <span class="stat-tile-sub" data-i18n="stats.activeWeek">hari aktif minggu ini</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ATUR -->
+      <section id="view-atur" class="page sub-page">
+        <header class="sub-head">
+          <button type="button" class="back-btn" data-view="lobby">&larr; <span data-i18n="common.pond">Kolam</span></button>
+          <div class="sub-head-row">
+            <div>
+              <h1 data-i18n="set.title">Atur</h1>
+              <p class="sub-text" data-i18n="set.sub">Habit otomatis, bahasa, tampilan, dan cadangan data</p>
+            </div>
+            <span id="set-status" class="save-pill" data-i18n="common.saved">Tersimpan otomatis</span>
+          </div>
+        </header>
+
+        <div class="card stack-form">
+          <h2 data-i18n="set.langTheme">Bahasa & Suasana Kolam</h2>
+
+          <div class="opt-row">
+            <span class="opt-label" data-i18n="set.language">Bahasa</span>
+            <div class="seg-toggle">
+              <button type="button" class="seg-btn lang-btn" data-lang="id">Indonesia</button>
+              <button type="button" class="seg-btn lang-btn" data-lang="en">English</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="opt-label" data-i18n="set.themeLock">Tema waktu</span>
+            <div class="pill-group" id="theme-lock-group">
+              <button type="button" class="choice-pill" data-theme="auto" data-i18n="theme.auto">Otomatis</button>
+              <button type="button" class="choice-pill" data-theme="pagi" data-i18n="theme.pagi">Pagi</button>
+              <button type="button" class="choice-pill" data-theme="siang" data-i18n="theme.siang">Siang</button>
+              <button type="button" class="choice-pill" data-theme="sore" data-i18n="theme.sore">Sore</button>
+              <button type="button" class="choice-pill" data-theme="malam" data-i18n="theme.malam">Malam</button>
+            </div>
+          </div>
+
+          <div class="opt-row">
+            <label for="set-nickname" class="opt-label" data-i18n="set.nickname">Nama panggilan</label>
+            <input type="text" id="set-nickname" class="field field-sm" maxlength="24" data-i18n-ph="set.nicknamePh">
+          </div>
+
+          <label class="toggle-box">
+            <input type="checkbox" id="set-reduce-motion">
+            <span data-i18n="set.reduceMotion">Matikan animasi kolam</span>
+          </label>
+        </div>
+
+        <div class="card stack-form">
+          <div class="card-row no-mb">
+            <h2 data-i18n="set.habitsTitle">Habit Otomatis</h2>
+            <span id="set-habit-count" class="sub-text">0</span>
+          </div>
+
+          <form id="set-habit-form" class="mini-habit-form">
+            <input type="text" id="set-habit-input" class="field" maxlength="80" required data-i18n-ph="set.habitPh">
+            <div class="opt-row">
+              <select id="set-habit-schedule" class="field field-sm">
+                <option value="setiap" data-i18n="sched.setiap">Setiap hari</option>
+                <option value="weekday" data-i18n="sched.weekday">Senin – Jumat</option>
+                <option value="weekend" data-i18n="sched.weekend">Sabtu – Minggu</option>
+              </select>
+              <input type="number" id="set-habit-target" class="field field-num" min="1" max="999" value="1" data-i18n-aria="todo.target">
+              <button type="submit" class="mini-btn simpan" data-i18n="common.add">Tambah</button>
+            </div>
+          </form>
+
+          <ul id="set-habit-list" class="item-list"></ul>
+        </div>
+
+        <div class="card stack-form">
+          <h2 data-i18n="set.streakTitle">Streak & Waktu Reset</h2>
+          <p class="muted-note" data-i18n="set.thresholdDesc">Atur batas maksimum tugas selesai buat gradasi warna kotak streak.</p>
+
+          <div class="threshold-grid">
+            <label class="thresh-box">
+              <span class="thresh-head"><span class="gh-cell lvl-1"></span><span data-i18n="set.lvl1">Tipis</span></span>
+              <input type="number" id="set-t1" class="field field-num full-w" min="1" max="50" value="2">
+            </label>
+            <label class="thresh-box">
+              <span class="thresh-head"><span class="gh-cell lvl-2"></span><span data-i18n="set.lvl2">Sedang</span></span>
+              <input type="number" id="set-t2" class="field field-num full-w" min="2" max="60" value="4">
+            </label>
+            <label class="thresh-box">
+              <span class="thresh-head"><span class="gh-cell lvl-3"></span><span data-i18n="set.lvl3">Pekat</span></span>
+              <input type="number" id="set-t3" class="field field-num full-w" min="3" max="99" value="6">
+            </label>
+          </div>
+          <p id="set-threshold-preview" class="muted-note"></p>
+
+          <div class="opt-row">
+            <label for="set-reset-hour" class="opt-label" data-i18n="set.resetHour">Jam pergantian hari</label>
+            <select id="set-reset-hour" class="field field-num-wide">
+              <option value="0">00:00</option><option value="1">01:00</option>
+              <option value="2">02:00</option><option value="3">03:00</option>
+              <option value="4">04:00</option><option value="5">05:00</option>
+              <option value="6">06:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card stack-form">
+          <h2 data-i18n="set.dataTitle">Cadangan & Data</h2>
+          <div class="btn-row-2">
+            <button type="button" id="btn-export-json" class="btn-secondary" data-i18n="set.export">Export JSON</button>
+            <button type="button" id="btn-import-json" class="btn-secondary" data-i18n="set.import">Import JSON</button>
+          </div>
+          <input type="file" id="input-import-json" accept="application/json,.json" hidden>
+
+          <div class="divider-line"></div>
+
+          <div class="reset-list">
+            <button type="button" id="btn-reset-today" class="btn-danger-soft" data-i18n="set.resetToday">Reset tugas hari ini</button>
+            <button type="button" id="btn-reset-stats" class="btn-danger-soft" data-i18n="set.resetStats">Reset riwayat statistik</button>
+            <button type="button" id="btn-reset-all" class="btn-danger" data-i18n="set.resetAll">Reset semua data</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

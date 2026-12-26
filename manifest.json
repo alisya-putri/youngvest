@@ -1,0 +1,12 @@
+{
+  "name": "Youngvest",
+  "short_name": "Youngvest",
+  "description": "To-do list, statistik streak, dan jurnal harian.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EE",
+  "theme_color": "#8FB28C",
+  "lang": "id"
+}
